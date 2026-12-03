@@ -2,8 +2,8 @@
 
 <picture><img src="./assets/header.svg?v=2" width="100%" alt="Elias M - Full-Stack Developer" /></picture>
 <picture><img src="./assets/profile.svg?v=2" width="100%" alt="Player profile" /></picture>
-<picture><img src="./assets/stats.svg?v=2" width="100%" alt="Stats" /></picture>
-<picture><img src="./assets/inventory.svg?v=2" width="100%" alt="Inventory: tech stack" /></picture>
+<picture><img src="./assets/stats.svg?v=3" width="100%" alt="Stats" /></picture>
+<picture><img src="./assets/inventory.svg?v=3" width="100%" alt="Inventory: tech stack" /></picture>
 <picture><img src="./assets/quests.svg?v=3" width="100%" alt="Quest log: experience" /></picture>
 
 <a href="https://github.com/eliasm4r/AgeOfCalamityRecomp"><img src="./assets/legendary1.svg?v=2" width="100%" alt="Legendary quest: AgeOfCalamityRecomp" /></a>
