@@ -28,8 +28,8 @@ text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',m
 <g><rect x="206" y="128" width="84" height="24" rx="12" fill="#0a0d14" stroke="#2a3345"/><text x="248" y="144" text-anchor="middle" class="chip">VULKAN</text><rect x="298" y="128" width="104" height="24" rx="12" fill="#0a0d14" stroke="#2a3345"/><text x="350" y="144" text-anchor="middle" class="chip">4K / 32:9</text><rect x="410" y="128" width="112" height="24" rx="12" fill="#0a0d14" stroke="#2a3345"/><text x="466" y="144" text-anchor="middle" class="chip">DLSS / FSR</text><rect x="530" y="128" width="44" height="24" rx="12" fill="#0a0d14" stroke="#8fb8ff" stroke-opacity=".6"/><text x="552" y="144" text-anchor="middle" class="chip" style="fill:#8fb8ff">C</text></g>
 <text x="206" y="181" class="chip">STATUS</text>
 <rect x="272" y="172" width="200" height="10" rx="5" fill="#0a0d14" stroke="#2a3345"/>
-<rect class="bar" x="273" y="173" width="70" height="8" rx="4" fill="url(#gold)"/>
-<text x="484" y="181" class="chip" style="fill:#e3b341">EARLY ACCESS</text>
+<rect class="bar" x="273" y="173" width="165" height="8" rx="4" fill="url(#gold)"/>
+<text x="484" y="181" class="chip" style="fill:#e3b341">ALPHA</text>
 <g class="blink"><polygon points="742,170 742,182 751,176" fill="#e3b341"/></g>
 <text x="806" y="181" text-anchor="end" font-size="11" letter-spacing="2" fill="#e3b341" font-weight="700">START</text>
 <rect x="1" y="1" width="838" height="212" rx="14" fill="url(#scan)" pointer-events="none"/>
